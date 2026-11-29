@@ -1,2 +1,45 @@
-# EV-Market-Performance-Analysis
-Electric Vehicle Market Performance and Insights using Tableau — Data Analytics Capstone Project.
+# Electric Vehicle Market Performance & Insights (2018–2026)
+
+**Data Analytics with Tableau | Solo Capstone Project**
+
+This project analyses the supplied electric vehicle dataset to support market strategy, manufacturer benchmarking, and battery technology research. Nine Tableau visualisations are organised into an interactive dashboard and a ten-point Tableau Story.
+
+## Live project
+
+- [Tableau Public Dashboard](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketPerformanceInsights)
+- [Tableau Public Story](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketAnalysisStory)
+- [Demonstration video (Google Drive)](https://drive.google.com/file/d/1SM--mZXC414iZSRs4g34UajbI8epLujn/view?usp=sharing)
+
+## Business scenarios and visualisations
+
+| Scenario | Visualisation | Purpose |
+| --- | --- | --- |
+| Market strategy | Vehicle Segment Market Share | Compare sales contributions by segment |
+| Market strategy | Annual Sales and Segment Growth | Compare model-year sales and year-over-year changes |
+| Market strategy | Regional Market Penetration | Compare segment sales across regions |
+| Competitive intelligence | Top 10 Manufacturers by Annual Sales | Benchmark manufacturer sales trends |
+| Competitive intelligence | Geographical Manufacturing Footprint | Compare sales associated with manufacturing countries |
+| Competitive intelligence | Manufacturer Customer Satisfaction | Benchmark the displayed customer satisfaction index |
+| Battery technology | Battery Chemistry Performance | Compare average battery capacity and driving range |
+| Battery technology | Battery Technology Adoption Trends | Compare sales associated with battery types over time |
+| Battery technology | Battery Efficiency vs Customer Adoption | Examine energy consumption and sales associations |
+
+## Key findings
+
+- SUVs account for 31.77% of recorded sales, followed by sedans (17.75%) and two-wheelers (11.01%).
+- CurrentMobility leads the displayed customer satisfaction ranking with an index of approximately 82.72.
+- LFP and NMC represent substantial shares of sales associated with battery technologies.
+- Lower energy consumption per kilometre is associated with higher sales in the grouped data; this does not establish causation.
+
+## Methodology
+
+The Tableau workflow connects the supplied CSV, aggregates recorded annual sales, calculates segment shares and year-over-year growth, compares average battery metrics, and presents the results through bar charts, line charts, heatmaps, area charts and scatter plots.
+
+## Submission documents
+
+The project documentation covers eight phases: ideation, requirement analysis, project design, project planning, development, performance testing, documentation and demonstration. The editable Word and PDF files, dataset, Tableau workbook and demonstration MP4 are intended as repository deliverables.
+
+## Limitations
+
+Findings describe the supplied dataset, not verified real-world EV market totals. Model year is not necessarily the year in which sales occurred. Manufacturing-country sales are a proxy for manufacturing footprint rather than measured factory output. The demonstration uses Tableau screenshots with AI-generated narration. The interactive dashboard and Story are available through the links above.
+
