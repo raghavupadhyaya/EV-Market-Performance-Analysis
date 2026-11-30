@@ -57,5 +57,5 @@ The [reference folder](reference/) contains the original SQL example, HTML proto
 
 ## Limitations
 
-Findings describe the supplied dataset, not verified real-world EV market totals. Model year is not necessarily the year in which sales occurred. Manufacturing-country sales are a proxy for manufacturing footprint rather than measured factory output. The demonstration uses Tableau screenshots with AI-generated narration. The interactive dashboard and Story are available through the links above.
+Findings describe the supplied dataset, not verified real-world EV market totals. Model year is not necessarily the year in which sales occurred. Manufacturing-country sales are a proxy for manufacturing footprint rather than measured factory output. The 6 min 10 sec demonstration combines AI-narrated Tableau screenshots with a live screen-recorded walkthrough of the locally running Flask dashboard and interactive Story. The Flask application is not publicly hosted. The interactive dashboard and Story are available through the links above.
 
