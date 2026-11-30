@@ -39,6 +39,18 @@ The Tableau workflow connects the supplied CSV, aggregates recorded annual sales
 
 The project documentation covers eight phases: ideation, requirement analysis, project design, project planning, development, performance testing, documentation and demonstration. The editable Word and PDF files, dataset, Tableau workbook and demonstration MP4 are intended as repository deliverables.
 
+## Flask web integration
+
+The local Flask application embeds the published Tableau Dashboard and Story on separate pages using Tableau Embedding API v3. It requires internet access to Tableau Public. From the repository root, run:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest test_app
+python app.py
+```
+
+Open `http://127.0.0.1:5000/` and select Dashboard or Story. Direct Tableau Public links are provided as a fallback. The included tests check route responses and embed markup; loading and interacting with the external Tableau views requires a browser. The Flask application is intended for local demonstration and is not publicly deployed.
+
 ## Supplied reference code
 
 The [reference folder](reference/) contains the original SQL example, HTML prototype and Flask/pandas dependency list. These are supplementary materials, not executed or deployed components of the Tableau submission. The HTML has illustrative values and a sample Superstore embed; use the live Tableau links above for actual project results.
