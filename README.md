@@ -49,7 +49,7 @@ python -m unittest test_app
 python app.py
 ```
 
-Open `http://127.0.0.1:5000/` and select Dashboard or Story. Direct Tableau Public links are provided as a fallback. The included tests check route responses and embed markup; loading and interacting with the external Tableau views requires a browser. The Flask application is intended for local demonstration and is not publicly deployed.
+Open `http://127.0.0.1:5000/` and select Dashboard or Story. Direct Tableau Public links are provided as a fallback. The included tests check route responses and embed markup; loading and interacting with the external Tableau views requires a browser. The Flask application was tested locally on 30 November 2026 using Flask 3.1.3: both published views rendered in Chrome, and selecting Segment Market Leaders changed the embedded Story scene. The application is not publicly deployed. The automated test result and measured load times were not independently recorded.
 
 ## Supplied reference code
 
