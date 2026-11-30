@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ view.title }} | EV Analytics</title>
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f3f6fa; color: #172638; font: 16px/1.5 system-ui, sans-serif; }
+    header { background: #143452; color: white; padding: 28px clamp(16px, 4vw, 56px); }
+    header p { margin: 4px 0 0; color: #d5e4f4; }
+    h1 { font-size: clamp(24px, 3vw, 36px); margin: 0; line-height: 1.2; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    nav a { padding: 10px 18px; border-radius: 7px; text-decoration: none; color: white; border: 1px solid #a9bfd4; }
+    nav a[aria-current="page"] { background: white; color: #143452; font-weight: 700; }
+    main { max-width: 1920px; margin: auto; padding: 24px clamp(12px, 3vw, 40px); }
+    h2 { margin: 0 0 6px; }
+    .intro { display: flex; gap: 16px; justify-content: space-between; align-items: start; flex-wrap: wrap; margin-bottom: 18px; }
+    .intro p { margin: 0; color: #465568; }
+    .link { color: #174c7d; font-weight: 600; }
+    .viz { overflow: auto; background: white; border: 1px solid #dbe3ed; border-radius: 10px; }
+    tableau-viz { display: block; }
+    footer { color: #465568; margin-top: 18px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Electric Vehicle Market Performance &amp; Insights (2018–2026)</h1>
+    <p>Data Analytics with Tableau · Solo capstone project</p>
+    <nav aria-label="Visualisation navigation">
+      <a href="{{ url_for('dashboard') }}"{% if active == 'dashboard' %} aria-current="page"{% endif %}>Dashboard</a>
+      <a href="{{ url_for('story') }}"{% if active == 'story' %} aria-current="page"{% endif %}>Story</a>
+    </nav>
+  </header>
+  <main>
+    <div class="intro">
+      <div><h2>{{ view.title }}</h2><p>{{ view.description }}</p></div>
+      <a class="link" href="{{ public_url }}" target="_blank" rel="noopener noreferrer">Open in Tableau Public</a>
+    </div>
+    <div class="viz">
+      <tableau-viz id="ev-viz" src="{{ embed_url }}" width="1800" height="{{ view.height }}" toolbar="bottom" hide-tabs></tableau-viz>
+    </div>
+    <noscript>Enable JavaScript to interact with the embedded view, or use the Tableau Public link above.</noscript>
+    <footer>Raghav Upadhyaya · Medi-Caps University, Indore · Visualisations hosted on Tableau Public. Internet access is required. On smaller screens, scroll the visualisation horizontally.</footer>
+  </main>
+</body>
+</html>
