@@ -39,6 +39,10 @@ The Tableau workflow connects the supplied CSV, aggregates recorded annual sales
 
 The project documentation covers eight phases: ideation, requirement analysis, project design, project planning, development, performance testing, documentation and demonstration. The editable Word and PDF files, dataset, Tableau workbook and demonstration MP4 are intended as repository deliverables.
 
+## Supplied reference code
+
+The [reference folder](reference/) contains the original SQL example, HTML prototype and Flask/pandas dependency list. These are supplementary materials, not executed or deployed components of the Tableau submission. The HTML has illustrative values and a sample Superstore embed; use the live Tableau links above for actual project results.
+
 ## Limitations
 
 Findings describe the supplied dataset, not verified real-world EV market totals. Model year is not necessarily the year in which sales occurred. Manufacturing-country sales are a proxy for manufacturing footprint rather than measured factory output. The demonstration uses Tableau screenshots with AI-generated narration. The interactive dashboard and Story are available through the links above.
