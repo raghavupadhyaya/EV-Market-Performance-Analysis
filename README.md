@@ -6,7 +6,7 @@ This project analyses the supplied electric vehicle dataset to support market st
 
 ## Live project
 
-- [Live EV Analytics Website (GitHub Pages)](https://raghavupadhyaya.github.io/EV-Market-Performance-Analysis/)
+- [Live EV Analytics Website](https://raghavupadhyaya.github.io/EV-Market-Performance-Analysis/)
 - [Tableau Public Dashboard](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketPerformanceInsights)
 - [Tableau Public Story](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketAnalysisStory?publish=yes)
 - [Demonstration video (Google Drive)](https://drive.google.com/file/d/1m7cgTSeGcCIXNEwb5WxyLYjKt43aIGl7/view?usp=sharing)
