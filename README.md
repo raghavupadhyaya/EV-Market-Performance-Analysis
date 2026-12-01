@@ -6,6 +6,7 @@ This project analyses the supplied electric vehicle dataset to support market st
 
 ## Live project
 
+- [Live EV Analytics Website (GitHub Pages)](https://raghavupadhyaya.github.io/EV-Market-Performance-Analysis/)
 - [Tableau Public Dashboard](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketPerformanceInsights)
 - [Tableau Public Story](https://public.tableau.com/app/profile/raghav.upadhyaya/viz/EVMarketPerformanceInsights_17959537236920/EVMarketAnalysisStory?publish=yes)
 - [Demonstration video (Google Drive)](https://drive.google.com/file/d/1m7cgTSeGcCIXNEwb5WxyLYjKt43aIGl7/view?usp=sharing)
@@ -38,6 +39,10 @@ The Tableau workflow connects the supplied CSV, aggregates recorded annual sales
 ## Submission documents
 
 The project documentation covers eight phases: ideation, requirement analysis, project design, project planning, development, performance testing, documentation and demonstration. The editable Word and PDF files, dataset, Tableau workbook and demonstration MP4 are intended as repository deliverables.
+
+## Public web integration (GitHub Pages)
+
+The [public website](https://raghavupadhyaya.github.io/EV-Market-Performance-Analysis/) hosts a static HTML version of the dashboard and Story interface, using the same published Tableau views and author watermark. It requires no local Python installation; Tableau Public supplies the interactive visualisations. The original Flask application is retained for local demonstration.
 
 ## Flask web integration
 
